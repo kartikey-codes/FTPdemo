@@ -9,7 +9,7 @@ if ($_FILES["file"]["error"] > 0) {
     $file_name = $_FILES["file"]["name"];
     $file_temp = $_FILES["file"]["tmp_name"];
     
-    $conn_id = ftp_connect($ftp_server);
+    $conn_id = ftp_ssl_connect($ftp_server);
     
     if ($conn_id) {
         $login_result = ftp_login($conn_id, $ftp_username, $ftp_password);
